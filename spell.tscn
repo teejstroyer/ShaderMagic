@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3 uid="uid://y154xj8i4eja"]
+
+[ext_resource type="Script" uid="uid://cr0qkqj00lc52" path="res://Spell.cs" id="1_cmwj5"]
+[ext_resource type="PackedScene" uid="uid://bbwnkb1w0hdv2" path="res://spell_node.tscn" id="2_p3h5g"]
+
+[node name="Spell" type="Node3D"]
+script = ExtResource("1_cmwj5")
+
+[node name="SpellNode" parent="." instance=ExtResource("2_p3h5g")]
